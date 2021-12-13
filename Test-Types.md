@@ -1,6 +1,6 @@
 The following test types are currently available:
 
-Note: Here, `message` describes only the sent text strings containing the commands specified in `config.json`.
+**Note**: Here, `message` describes only the sent text strings containing the commands specified in `config.json`.
 
 ### Relay
 Relays the message without modification or delay. 
